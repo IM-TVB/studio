@@ -1,3 +1,7 @@
+Try WorkBuddy AI, your everyday work assistant. Sign up with my link and send your first message to get 450 bonus credits. https://workbuddy.ai/invite?code=26XKB2RC
+
+
+
 # Angkor Hosting ⚡
 
 > **Next-Generation High Performance Minecraft & Game Server Hosting**
