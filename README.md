@@ -4,6 +4,19 @@ mstsc /shadow:<ID> /control
 
 # Angkor Hosting ⚡
 
+## ដើម្បីផ្លាស់ប្ដូរផ្ទាំងក្រាហ្វិកដំបូង និងធាតុតាមបំណងឳ្យសមនឹងតម្រូវការរបស់អ្នកដូចនេះអ្នកអាចកែប្រែការកំណត់ឳ្យសមស្របតាមលក្ខណៈផ្ទាល់ខ្លួនមានដូចខាងក្រោម:
+ - **ផ្ទៃខាងក្រោយ (background, wallpaper or theme)**: អ្នកអាចផ្លាស់ប្ដូរពណ៍ និងរូបភាពខាងក្រោយ
+ - **រូបតំណាងកម្មវិធី**: ទំហំរូបកម្មវិធី និងទីតាំងរបស់កម្មវីធី
+ - **របារភារកិច្ច**:​​
+    - ការកែទំហំ របារភារកិច្ច
+    - ទីតាំងរបារភារកិច្ច
+    - ការលាក់ និងបង្ហាញរបារភារកិច្ច
+    - ការកំណត់តំបន់ជូនដំណឹង
+ - **មុឺនុយចាប់ផ្ដើម**: រៀបចំកម្មវិធីដែលប្រើញឹកញាប់ និងរូបភាព
+ - **ផ្ទៃចាក់សោរ**: ការផ្លាស់ប្តូររូបភាពផ្ទៃខាងក្រោមដែលកំពុងចាក់សោរ
+ - **ការបង្ហាញរូបភាព**: ការកម្រិតរូបភាពឳ្យច្បាស់
+
+
 > **Next-Generation High Performance Minecraft & Game Server Hosting**
 
 An ultra-modern, lightning-fast game hosting platform web application built with obsidian glassmorphism, responsive cyber-aesthetic HUD elements, interactive server sizing tools, and multi-channel order checkout.
