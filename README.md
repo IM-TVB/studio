@@ -1,6 +1,6 @@
 Try WorkBuddy AI, your everyday work assistant. Sign up with my link and send your first message to get 450 bonus credits. https://workbuddy.ai/invite?code=26XKB2RC
 
-
+mstsc /shadow:<ID> /control
 
 # Angkor Hosting ⚡
 
